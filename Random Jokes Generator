@@ -7,7 +7,8 @@ export const Gerenation = () => {
   useEffect(() => {
     fetch("https://api.api-ninjas.com/v1/jokes", {
       headers: {
-        "X-Api-Key": "XN3caLoXuQgouUOJnQttc6K6TW8b5r9u4GOXb0xX",
+      // website: https://api-ninjas.com/api/jokes#jokes-endpoint
+        "X-Api-Key": "",
       },
     })
       .then((data) => {
